@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Café Aroma Landing Page</title>
+  <link rel="stylesheet" href="style1.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+  <!-- Hero Section -->
+  <div class="hero">
+    <h1>☕ Café Aroma</h1>
+    <p>Nikmati kopi terbaik dengan suasana yang hangat</p>
+    <button class="btn-primary" id="btnReservasi">Reservasi Sekarang</button>
+  </div>
+
+  <!-- Menu Section -->
+  <div class="menu-section">
+    <h2>Menu Pilihan Kami</h2>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <h3>☕ Espresso</h3>
+        <p>Kopi hitam pekat dengan cita rasa yang kuat dan aroma yang menggugah selera</p>
+        <div class="price">Rp 25.000</div>
+      </div>
+      <div class="menu-card">
+        <h3>🥤 Cappuccino</h3>
+        <p>Kombinasi sempurna antara espresso, susu hangat, dan foam lembut</p>
+        <div class="price">Rp 35.000</div>
+      </div>
+      <div class="menu-card">
+        <h3>🍰 Tiramisu</h3>
+        <p>Dessert klasik Italia dengan lapisan kopi dan krim mascarpone</p>
+        <div class="price">Rp 45.000</div>
+      </div>
+      <div class="menu-card">
+        <h3>🥐 Croissant</h3>
+        <p>Pastry renyah dengan mentega berkualitas tinggi</p>
+        <div class="price">Rp 30.000</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Reservation Form -->
+  <div class="reservation-form" id="formReservasi" style="display: none;">
+    <h2>Form Reservasi</h2>
+    <form id="reservationForm">
+      <div class="form-group">
+        <label for="nama">Nama Lengkap</label>
+        <input type="text" id="nama" placeholder="Masukkan nama Anda" required>
+      </div>
+      <div class="form-group">
+        <label for="telepon">Nomor Telepon</label>
+        <input type="tel" id="telepon" placeholder="08xx-xxxx-xxxx" required>
+      </div>
+      <div class="form-group">
+        <label for="tanggal">Tanggal Reservasi</label>
+        <input type="date" id="tanggal" required>
+      </div>
+      <div class="form-group">
+        <label for="waktu">Waktu</label>
+        <select id="waktu" required>
+          <option value="">Pilih Waktu</option>
+          <option value="09:00">09:00 WIB</option>
+          <option value="12:00">12:00 WIB</option>
+          <option value="15:00">15:00 WIB</option>
+          <option value="18:00">18:00 WIB</option>
+          <option value="20:00">20:00 WIB</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="jumlah">Jumlah Orang</label>
+        <input type="number" id="jumlah" min="1" max="10" placeholder="Jumlah orang" required>
+      </div>
+      <button type="submit" class="btn-submit">Kirim Reservasi</button>
+    </form>
+    <div class="info-box" id="infoBox">
+      <strong>✓ Informasi:</strong> Form reservasi siap diisi. Pastikan data yang Anda masukkan sudah benar.
+    </div>
+  </div>
+
+  <script src="script1.js"></script>
+</body>
+</html>

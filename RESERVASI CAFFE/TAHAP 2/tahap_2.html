@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistem Reservasi Café</title>
+  <link rel="stylesheet" href="style2.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <div class="header">
+      <h1>☕ Sistem Reservasi Café Aroma</h1>
+      <p>Kelola reservasi pelanggan dengan mudah</p>
+    </div>
+
+    <!-- Form Section -->
+    <div class="form-section">
+      <h2>Form Reservasi</h2>
+      <form id="formReservasi">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="nama">Nama Lengkap</label>
+            <input type="text" id="nama" placeholder="Contoh: Budi Santoso" required>
+          </div>
+          <div class="form-group">
+            <label for="telepon">Nomor Telepon</label>
+            <input type="tel" id="telepon" placeholder="08xx-xxxx-xxxx" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="tanggal">Tanggal Reservasi</label>
+            <input type="date" id="tanggal" required>
+          </div>
+          <div class="form-group">
+            <label for="waktu">Waktu</label>
+            <select id="waktu" required>
+              <option value="">Pilih Waktu</option>
+              <option value="09:00">09:00 WIB</option>
+              <option value="12:00">12:00 WIB</option>
+              <option value="15:00">15:00 WIB</option>
+              <option value="18:00">18:00 WIB</option>
+              <option value="20:00">20:00 WIB</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="jumlah">Jumlah Orang</label>
+            <input type="number" id="jumlah" min="1" max="20" placeholder="1-20 orang" required>
+          </div>
+        </div>
+        <div class="btn-group">
+          <button type="submit" class="btn btn-tambah" id="btnSubmit">+ Tambah Reservasi</button>
+          <button type="button" class="btn btn-reset" id="btnReset">↺ Reset Form</button>
+        </div>
+      </form>
+    </div>
+
+    <!-- Table Section -->
+    <div class="table-section">
+      <h2>Daftar Reservasi</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>No</th>
+            <th>Nama</th>
+            <th>Telepon</th>
+            <th>Tanggal</th>
+            <th>Waktu</th>
+            <th>Jumlah</th>
+            <th>Status</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody">
+          <tr>
+            <td colspan="8" class="empty-state">
+              <strong>Belum ada data reservasi</strong><br>
+              Silakan tambahkan reservasi baru menggunakan form di atas
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="script2.js"></script>
+</body>
+</html>
